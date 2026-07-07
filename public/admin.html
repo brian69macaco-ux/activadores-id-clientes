@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Pedidos de Ativação</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <div class="login-card">
+      <div class="logo">Admin Panel</div>
+      <p class="subtitle">Pedidos de ativação</p>
+      <form id="login-form">
+        <input type="password" id="password" placeholder="Senha" required>
+        <button type="submit" class="btn-primary full">Entrar</button>
+      </form>
+      <p id="login-error" class="error hidden"></p>
+    </div>
+  </div>
+
+  <div id="app" class="layout hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <strong>Pedidos</strong>
+        <span>ADMIN</span>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-tab="pending">⏳ Pendentes</button>
+        <button class="nav-item" data-tab="approved">✓ Aprovados</button>
+        <button class="nav-item" data-tab="rejected">✕ Recusados</button>
+        <button class="nav-item" data-tab="activations">📋 Ativados</button>
+      </nav>
+      <a href="/" class="back-link">← Voltar ao site</a>
+    </aside>
+
+    <main class="main">
+      <header class="page-header">
+        <div>
+          <h1 id="page-title">Pedidos pendentes</h1>
+          <p id="page-sub">Aprove ou recuse os pedidos dos clientes</p>
+        </div>
+        <button id="refresh-btn" class="tool-btn">Atualizar</button>
+      </header>
+
+      <div class="stats-row">
+        <div class="stat-card"><span>Pendentes</span><strong id="stat-pending">0</strong></div>
+        <div class="stat-card green"><span>Aprovados</span><strong id="stat-approved">0</strong></div>
+        <div class="stat-card red"><span>Recusados</span><strong id="stat-rejected">0</strong></div>
+        <div class="stat-card"><span>Total</span><strong id="stat-total">0</strong></div>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-wrap">
+          <table>
+            <thead id="table-head"></thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/admin.js"></script>
+</body>
+</html>

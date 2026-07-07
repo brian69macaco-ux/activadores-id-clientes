@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ativação de Conta</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="public-page">
+  <div class="public-wrap">
+    <div class="public-card">
+      <div class="public-logo">⚡ Ativação</div>
+      <h1>Solicitar ativação</h1>
+      <p class="public-sub">Envie seu ID e o plano que você comprou. A ativação é feita manualmente pelo admin.</p>
+
+      <form id="request-form">
+        <label>Seu ID (Account ID)</label>
+        <input type="text" id="uid" placeholder="Ex: 632825155" required inputmode="numeric">
+
+        <label>Plano comprado</label>
+        <div class="plan-options">
+          <label class="plan-option">
+            <input type="radio" name="plan" value="semanal" checked>
+            <span class="plan-box">
+              <strong>Semanal</strong>
+              <small>7 dias de acesso</small>
+            </span>
+          </label>
+          <label class="plan-option">
+            <input type="radio" name="plan" value="mensal">
+            <span class="plan-box">
+              <strong>Mensal</strong>
+              <small>30 dias de acesso</small>
+            </span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary full">Enviar pedido</button>
+      </form>
+
+      <p id="form-msg" class="form-msg hidden"></p>
+    </div>
+
+    <p class="admin-link"><a href="/admin">Área do admin</a></p>
+  </div>
+  <script src="/request.js"></script>
+</body>
+</html>
